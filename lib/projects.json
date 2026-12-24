@@ -1,10 +1,23 @@
 [
   {
+    "title": "Late Delivery Risk",
+    "year": "2026",
+    "url": "https://github.com/GianRobles1519/late-delivery-rsik",
+    "image": "images/late-delivery-risk.png",
+    "description": "Predicts at checkout whether an order will be delivered late, using about 63,000 orders from Kaggle's DataCo supply chain dataset. I compared logistic regression with a tuned LightGBM model and used SHAP to explain it: lateness comes almost entirely from the shipping mode and, for Same Day orders, the time the order was placed. A simple two-part rule built from those facts does as well as LightGBM, and under assumed costs, expediting only the orders it flags is 15% cheaper than expediting every order."
+  },
+  {
     "title": "Bikewatching",
     "year": "2026",
     "url": "https://gianrobles1519.github.io/BikeWatching/",
     "image": "images/bikewatching.png",
     "description": "Built with Mapbox GL JS and D3, this map plots Bluebikes stations over Boston and Cambridge bike lanes. Each station's circle grows with its traffic and is colored by whether riders mostly leave from it or arrive at it. A time slider lets you scrub through the day to watch commuting patterns shift."
+  },
+  {
+    "title": "Hawaii Hotel Engagement",
+    "year": "2026",
+    "url": "https://gianrobles1519.github.io/hawaii-hotel-engagement/",
+    "description": "My DSC 80 final project asks whether Hawaiian hotels that respond to Google Maps reviews have higher ratings. Using about 69,000 reviews of 329 hotels, I ran missingness and permutation tests, and hotels that respond rate slightly higher (about 0.09 stars, p = 0.04). I also built a linear regression that predicts a hotel's average rating to within about 0.34 stars, and checked that it works equally well for hotels that do and don't respond."
   },
   {
     "title": "Project 2",
