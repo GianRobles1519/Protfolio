@@ -444,22 +444,36 @@ html:has(.resume-viewer) {
 }
 
 /* --- Homepage photo wall --- */
-/* Columns pack photos of different shapes together like a gallery wall;
-   each photo is a white-bordered print, tilted a little. */
+/* Three centered rows (3, 3, 2 photos). Every photo in a row is the same
+   height and keeps its own shape (nothing is cropped). The height is set so
+   the widest row (the landscape photo plus two portraits) fits the page. */
 .photo-wall {
-  columns: 3 12rem;
-  column-gap: 1.25rem;
-  padding: 1rem 0.5rem;
+  container-type: inline-size;
   margin-block: 1.5rem 2.5rem;
+  padding: 0.5rem;
+}
+
+.photo-row {
+  --row-h: min(17rem, (100cqi - 6rem) / 3.05);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+/* On narrow screens, photos get bigger and rows wrap onto more lines */
+@container (width < 32rem) {
+  .photo-row {
+    --row-h: 12rem;
+  }
 }
 
 .photo-wall img {
   display: block;
   box-sizing: border-box;
-  width: 100%;
-  height: auto;
-  margin-bottom: 1.25rem;
-  break-inside: avoid;
+  height: var(--row-h);
+  width: auto;
   border: 0.5rem solid white;
   box-shadow: 0 0.3rem 0.8rem rgb(0 0 0 / 25%);
   position: relative;
@@ -467,11 +481,11 @@ html:has(.resume-viewer) {
   transition: rotate 0.2s, scale 0.2s;
 }
 
-.photo-wall img:nth-child(even) {
+.photo-wall img:nth-child(2) {
   rotate: 1.5deg;
 }
 
-.photo-wall img:nth-child(3n) {
+.photo-wall img:nth-child(3) {
   rotate: -0.5deg;
 }
 
