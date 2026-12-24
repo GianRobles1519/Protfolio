@@ -425,13 +425,13 @@ dl.info[hidden]:not(:hover, :focus-within) {
   background-color: color-mix(in oklch, var(--color-accent), canvas 85%);
 }
 
-/* The viewer breaks out of the 100ch text column to span the window,
-   leaving a 1rem gap on each side, and fills most of its height. */
+/* The viewer breaks out of the 100ch text column: 85% of the window's
+   width, centered, and most of its height. */
 .resume-viewer {
   display: block;
-  width: calc(100vw - 2rem);
-  margin-inline: calc(50% - 50vw + 1rem);
-  height: calc(100vh - 8rem);
+  width: 85vw;
+  margin-inline: calc(50% - 42.5vw);
+  height: calc(100vh - 12rem);
   min-height: 30rem;
   border: 1px solid oklch(50% 10% 200 / 40%);
   border-radius: 0.4em;
