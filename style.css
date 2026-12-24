@@ -442,3 +442,47 @@ dl.info[hidden]:not(:hover, :focus-within) {
 html:has(.resume-viewer) {
   overflow-x: clip;
 }
+
+/* --- Homepage photo wall --- */
+/* Columns pack photos of different shapes together like a gallery wall;
+   each photo is a white-bordered print, tilted a little. */
+.photo-wall {
+  columns: 3 12rem;
+  column-gap: 1.25rem;
+  padding: 1rem 0.5rem;
+  margin-block: 1.5rem 2.5rem;
+}
+
+.photo-wall img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1.25rem;
+  break-inside: avoid;
+  border: 0.5rem solid white;
+  box-shadow: 0 0.3rem 0.8rem rgb(0 0 0 / 25%);
+  position: relative;
+  rotate: -1.5deg;
+  transition: rotate 0.2s, scale 0.2s;
+}
+
+.photo-wall img:nth-child(even) {
+  rotate: 1.5deg;
+}
+
+.photo-wall img:nth-child(3n) {
+  rotate: -0.5deg;
+}
+
+.photo-wall img:hover {
+  rotate: 0deg;
+  scale: 1.04;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-wall img {
+    transition: none;
+  }
+}

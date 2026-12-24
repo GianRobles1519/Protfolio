@@ -1,1 +1,4 @@
 node_modules/
+
+# Original full-size photos (may contain GPS location); the site uses images/wall/
+images/image[1-7].jpeg
