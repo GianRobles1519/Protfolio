@@ -445,7 +445,7 @@ html:has(.resume-viewer) {
 
 /* --- Homepage photo wall --- */
 /* Three centered rows (3, 3, 2 photos). Every photo in a row is the same
-   height and keeps its own shape (nothing is cropped). Rows are 10rem tall,
+   height and keeps its own shape (nothing is cropped). Rows are 12rem tall,
    so the whole wall fits on screen, and shrink if the widest row (the
    landscape photo plus two portraits) would not fit the page. */
 .photo-wall {
@@ -455,7 +455,7 @@ html:has(.resume-viewer) {
 }
 
 .photo-row {
-  --row-h: min(10rem, (100cqi - 6rem) / 3.05);
+  --row-h: min(12rem, (100cqi - 6rem) / 3.05);
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -466,7 +466,7 @@ html:has(.resume-viewer) {
 /* On narrow screens, photos get bigger and rows wrap onto more lines */
 @container (width < 32rem) {
   .photo-row {
-    --row-h: 8rem;
+    --row-h: 9.5rem;
   }
 }
 
